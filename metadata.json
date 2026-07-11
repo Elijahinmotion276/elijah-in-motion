@@ -1,0 +1,6 @@
+{
+  "name": "Elijah In Motion",
+  "description": "Premium professional photography by Elijah Hicks in Tazewell, Virginia, specializing in sports, portraits, engagements, weddings, senior, and nature photography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

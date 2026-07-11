@@ -1,0 +1,7 @@
+To change the logo of your application to your own custom image, follow these simple steps:
+
+1. Prepare your logo image (PNG format is recommended with transparent background, e.g. logo.png).
+2. Save or rename your logo image file to "logo.png".
+3. Upload or place your "logo.png" file directly in this folder ("public/assets/").
+   - You can do this by dragging and dropping your file into this directory using the AI Studio File Explorer sidebar on the left.
+4. Once placed here at "public/assets/logo.png", it will automatically override the camera icon fallback and display your customized branding!
